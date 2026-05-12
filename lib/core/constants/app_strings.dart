@@ -1,0 +1,38 @@
+class AppStrings {
+  AppStrings._();
+  static const String appName = 'Mini Market';
+  static const String appSubtitle = 'Premium Katalog';
+  static const String loginTitle = 'Hoş Geldiniz';
+  static const String loginSubtitle = 'Devam etmek için giriş yapın';
+  static const String nameHint = 'İsim Soyisim';
+  static const String passwordHint = 'Şifre';
+  static const String loginButton = 'Giriş Yap';
+  static const String nameRequired = 'Lütfen isminizi girin';
+  static const String passwordRequired = 'Lütfen şifrenizi girin';
+  static const String passwordTooShort = 'Şifre en az 4 karakter olmalı';
+  static const String welcome = 'Hoş Geldiniz 👋';
+  static const String searchHint = 'Ürün ara...';
+  static const String allCategories = 'Tümü';
+  static const String categoryIphone = 'iPhone';
+  static const String categoryMac = 'Mac';
+  static const String categoryIpad = 'iPad';
+  static const String categoryWatch = 'Watch';
+  static const String categoryAccessory = 'Aksesuar';
+  static const String description = 'Açıklama';
+  static const String specifications = 'Özellikler';
+  static const String addToCart = 'Sepete Ekle';
+  static const String addedToCart = 'Ürün sepete eklendi!';
+  static const String cart = 'Sepet';
+  static const String cartEmpty = 'Sepetiniz boş';
+  static const String cartEmptySubtitle = 'Alışverişe başlamak için ürün ekleyin';
+  static const String startShopping = 'Alışverişe Başla';
+  static const String total = 'Toplam';
+  static const String checkout = 'Ödeme';
+  static const String removeFromCart = 'Sepetten Kaldır';
+  static const String itemRemoved = 'Ürün sepetten kaldırıldı';
+  static const String loading = 'Yükleniyor...';
+  static const String error = 'Bir hata oluştu';
+  static const String retry = 'Tekrar Dene';
+  static const String noProducts = 'Ürün bulunamadı';
+  static const String currency = '₺';
+}
